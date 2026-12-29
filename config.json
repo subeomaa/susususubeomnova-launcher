@@ -1,0 +1,8 @@
+{
+  "serverName": "susususubeomnova",
+  "serverAddress": "127.0.0.1:25565",
+  "instanceDir": "./instance",
+  "memoryMB": 6144,
+  "javaPath": "java",
+  "azureClientId": ""
+}

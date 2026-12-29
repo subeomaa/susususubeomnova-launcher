@@ -1,0 +1,26 @@
+{
+  "name": "cobbleverse-launcher",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node src/cli.ts",
+    "test": "node --test test/core.test.ts test/auth.test.ts",
+    "build": "esbuild src/app/main.ts src/app/preload.ts --bundle --platform=node --format=cjs --external:electron --outdir=dist --out-extension:.js=.cjs",
+    "app": "npm run build && electron .",
+    "typecheck": "tsc --noEmit"
+  },
+  "main": "dist/main.cjs",
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "electron": "^45.8.2",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^7.2.5"
+  }
+}
